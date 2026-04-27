@@ -4,6 +4,7 @@ import cors from 'cors';
 import produtoRoutes from './routes/produtoRoutes.js';
 import pedidoRoutes from './routes/pedidoRoutes.js';
 import clienteRoutes from './routes/clienteRoutes.js';
+import lojaRoutes from './routes/lojaRoutes.js';
 
 
 
@@ -15,6 +16,7 @@ app.use(express.json());
 app.use('/api', produtoRoutes);
 app.use('/api', pedidoRoutes);
 app.use('/api', clienteRoutes);
+app.use('/api', lojaRoutes);
 
 app.listen(3000, () => {
   console.log('Servidor rodando na porta 3000');
